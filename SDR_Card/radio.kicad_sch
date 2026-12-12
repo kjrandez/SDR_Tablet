@@ -6165,7 +6165,7 @@
 			(uuid "23276d70-1477-4a20-884b-fb8a1a28bbc8")
 		)
 		(instances
-			(project "ZedBoard_SDR_Card"
+			(project "SDR_Card"
 				(path "/e75cae81-aecf-4ebf-b5f6-9fca8f7c6a75"
 					(reference "U1")
 					(unit 1)
@@ -6715,7 +6715,7 @@
 			(uuid "23276d70-1477-4a20-884b-fb8a1a28bbc9")
 		)
 		(instances
-			(project "ZedBoard_SDR_Card"
+			(project "SDR_Card"
 				(path "/e75cae81-aecf-4ebf-b5f6-9fca8f7c6a75"
 					(reference "U1")
 					(unit 2)

@@ -6735,7 +6735,7 @@
 			(uuid "f68d14ef-f7d0-4046-a0e8-6867c42a23bc")
 		)
 		(instances
-			(project "ZedBoard_SDR_Card"
+			(project "SDR_Card"
 				(path "/35a844bc-bdf7-4a49-8ac5-497b3c457243"
 					(reference "#PWR01")
 					(unit 1)
@@ -6813,7 +6813,7 @@
 			(uuid "fca5e72f-c8e9-4bc6-a3af-0769c3719f3d")
 		)
 		(instances
-			(project "ZedBoard_SDR_Card"
+			(project "SDR_Card"
 				(path "/35a844bc-bdf7-4a49-8ac5-497b3c457243"
 					(reference "#PWR03")
 					(unit 1)
@@ -6892,7 +6892,7 @@
 			(uuid "cf102949-f589-4bf8-a088-4fe9cc5d2af1")
 		)
 		(instances
-			(project "ZedBoard_SDR_Card"
+			(project "SDR_Card"
 				(path "/35a844bc-bdf7-4a49-8ac5-497b3c457243"
 					(reference "R1")
 					(unit 1)
@@ -7521,7 +7521,7 @@
 			(uuid "83e448bc-ef68-4aa7-b007-d54651954ce6")
 		)
 		(instances
-			(project "ZedBoard_SDR_Card"
+			(project "SDR_Card"
 				(path "/35a844bc-bdf7-4a49-8ac5-497b3c457243"
 					(reference "J1")
 					(unit 4)
@@ -8150,7 +8150,7 @@
 			(uuid "83e448bc-ef68-4aa7-b007-d54651954ce7")
 		)
 		(instances
-			(project "ZedBoard_SDR_Card"
+			(project "SDR_Card"
 				(path "/35a844bc-bdf7-4a49-8ac5-497b3c457243"
 					(reference "J1")
 					(unit 1)
@@ -8779,7 +8779,7 @@
 			(uuid "83e448bc-ef68-4aa7-b007-d54651954ce8")
 		)
 		(instances
-			(project "ZedBoard_SDR_Card"
+			(project "SDR_Card"
 				(path "/35a844bc-bdf7-4a49-8ac5-497b3c457243"
 					(reference "J1")
 					(unit 2)
@@ -8857,7 +8857,7 @@
 			(uuid "c1a91b17-8cee-42a2-aa02-2d172a509c63")
 		)
 		(instances
-			(project "ZedBoard_SDR_Card"
+			(project "SDR_Card"
 				(path "/35a844bc-bdf7-4a49-8ac5-497b3c457243"
 					(reference "#PWR07")
 					(unit 1)
@@ -8935,7 +8935,7 @@
 			(uuid "e7327a3b-e2a5-4a87-ae4a-a7ef72bf30c5")
 		)
 		(instances
-			(project "ZedBoard_SDR_Card"
+			(project "SDR_Card"
 				(path "/35a844bc-bdf7-4a49-8ac5-497b3c457243"
 					(reference "#PWR05")
 					(unit 1)
@@ -9013,7 +9013,7 @@
 			(uuid "67d44d45-c183-498f-b506-37263a5d1cfb")
 		)
 		(instances
-			(project "ZedBoard_SDR_Card"
+			(project "SDR_Card"
 				(path "/35a844bc-bdf7-4a49-8ac5-497b3c457243"
 					(reference "#PWR06")
 					(unit 1)
@@ -9092,7 +9092,7 @@
 			(uuid "38b7e78b-3670-4a0c-a8fd-92c8b3f886db")
 		)
 		(instances
-			(project "ZedBoard_SDR_Card"
+			(project "SDR_Card"
 				(path "/35a844bc-bdf7-4a49-8ac5-497b3c457243"
 					(reference "R4")
 					(unit 1)
@@ -9171,7 +9171,7 @@
 			(uuid "a27098b2-f852-46cd-b726-963606e86708")
 		)
 		(instances
-			(project "ZedBoard_SDR_Card"
+			(project "SDR_Card"
 				(path "/35a844bc-bdf7-4a49-8ac5-497b3c457243"
 					(reference "R2")
 					(unit 1)
@@ -9250,7 +9250,7 @@
 			(uuid "b8a5cc53-8657-4248-88f3-eac0aa021340")
 		)
 		(instances
-			(project "ZedBoard_SDR_Card"
+			(project "SDR_Card"
 				(path "/35a844bc-bdf7-4a49-8ac5-497b3c457243"
 					(reference "R3")
 					(unit 1)
@@ -9328,7 +9328,7 @@
 			(uuid "4d4eee76-ccf2-4c12-a3d2-a4d36d08789c")
 		)
 		(instances
-			(project "ZedBoard_SDR_Card"
+			(project "SDR_Card"
 				(path "/35a844bc-bdf7-4a49-8ac5-497b3c457243"
 					(reference "#PWR010")
 					(unit 1)
@@ -9406,7 +9406,7 @@
 			(uuid "9ae05265-fdaa-4869-aa0b-e3a07af60fc7")
 		)
 		(instances
-			(project "ZedBoard_SDR_Card"
+			(project "SDR_Card"
 				(path "/35a844bc-bdf7-4a49-8ac5-497b3c457243"
 					(reference "#PWR08")
 					(unit 1)
@@ -9484,7 +9484,7 @@
 			(uuid "4f308fa2-3f40-4d2a-b819-1a37dcd9832a")
 		)
 		(instances
-			(project "ZedBoard_SDR_Card"
+			(project "SDR_Card"
 				(path "/35a844bc-bdf7-4a49-8ac5-497b3c457243"
 					(reference "#PWR04")
 					(unit 1)
@@ -9562,7 +9562,7 @@
 			(uuid "c25ee2b3-ff84-4dd6-b65b-d02475ddd1dd")
 		)
 		(instances
-			(project "ZedBoard_SDR_Card"
+			(project "SDR_Card"
 				(path "/35a844bc-bdf7-4a49-8ac5-497b3c457243"
 					(reference "#PWR09")
 					(unit 1)
@@ -10191,7 +10191,7 @@
 			(uuid "83e448bc-ef68-4aa7-b007-d54651954ce9")
 		)
 		(instances
-			(project "ZedBoard_SDR_Card"
+			(project "SDR_Card"
 				(path "/35a844bc-bdf7-4a49-8ac5-497b3c457243"
 					(reference "J1")
 					(unit 3)
@@ -10269,7 +10269,7 @@
 			(uuid "04b46f1f-323e-4eba-9c45-aaf0c2a81a39")
 		)
 		(instances
-			(project "ZedBoard_SDR_Card"
+			(project "SDR_Card"
 				(path "/35a844bc-bdf7-4a49-8ac5-497b3c457243"
 					(reference "#PWR02")
 					(unit 1)
@@ -10283,4 +10283,23 @@
 		)
 	)
 	(embedded_fonts no)
+	(embedded_files
+		(file
+			(name "DefaultTemplate.kicad_wks")
+			(type worksheet)
+			(data |KLUv/WDlBzUSAKaZUiEQ0zb8P046nAIYzVA4pXd1hx4JQmcQ4Lq3YLcjAgD43xtIAEMASwCj5S9X
+				tCy9pmc+xJ6bsWjZi/oN4fI/9ytJmkjO33Jek1IWauvH4bWIJOVbv7dvvphKmqyMUorVWT1rXO7b
+				qaSp3HgsoQfiTRVYJWV9oW6rl5qkKOX/uf+9nZitPu1kgT4bzLj6e5e8Pj3Md9+8NfiiT5/+2/uS
+				ovyOXn7w7lH/64/Un8HgPalnjNle+Y6jBuk1AAhGgJALRf25YVLHg5NwlC3SuRFCnXNe1Selcxqu
+				AjbaOi1h2SYSCScK+OG+l9h7g/b9fEEHXfCXHI2tTjVQtT6/75s0k1WzjdFxneGyFavVkA0uQmFm
+				kceim2hbZ55DOSh75KgR9qq04tAgjQdCFBgsOg3SbdtCYi3NLswWGppjY3AKESsmnZQKsf+9GQnl
+				H26gEUXHUM1MilLMbmBEpMbsHBBCdqsvWPFAHnGg6FovJE7mEBCAZtU5BxAMEgItGYiyWTe0i1x2
+				6WViimBKiEDpNZ7CPxz8skGc0CSUQ4hpWMyGgMzrgqcX4Hwp5cDKpN6mBYdJB3hk8a2PjoiAhEGA
+				TgJ+0EGCMCdi6KLNY2DvwwkL2V9JrwLkx3NZemok+Cl/CJrUoSfR/Q3oCBf0ZWLOL+dhiQnE+Eh2
+				JvNofTnl/EWiO8fttUC4JDwWhpZ71GhgiNpNrA1wHCzuFVr5NnO5+BgE77mdhnb7joQLxhsGA39E
+				ves7kvZL/fSuUfgCvkL/r3oEbXy8Kg==|
+			)
+			(checksum "CD90D8E69FE457518DBACD75AAAB3A20")
+		)
+	)
 )
