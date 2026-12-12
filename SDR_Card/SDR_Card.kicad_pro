@@ -492,7 +492,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "ZedBoard_SDR_Card.kicad_pro",
+    "filename": "SDR_Card.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -653,15 +653,15 @@
     "meta": {
       "version": 1
     },
-    "page_layout_descr_file": "",
+    "page_layout_descr_file": "kicad-embed://DefaultTemplate.kicad_wks",
     "plot_directory": "",
     "reuse_designators": true,
     "subpart_first_id": 65,
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "ZedBoard_SDR_Card.kicad_sch",
-        "name": "ZedBoard_SDR_Card",
+        "filename": "SDR_Card.kicad_sch",
+        "name": "SDR_Card",
         "uuid": "35a844bc-bdf7-4a49-8ac5-497b3c457243"
       },
       {
@@ -676,7 +676,7 @@
   "sheets": [
     [
       "35a844bc-bdf7-4a49-8ac5-497b3c457243",
-      "ZedBoard_SDR_Card"
+      "SDR_Card"
     ],
     [
       "e75cae81-aecf-4ebf-b5f6-9fca8f7c6a75",

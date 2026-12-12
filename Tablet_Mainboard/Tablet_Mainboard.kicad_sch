@@ -1,0 +1,39 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "691a1d4f-687c-4eb1-b3ba-3316faece097")
+	(paper "A4")
+	(title_block
+		(title "Tablet Mainboard")
+		(date "2026-12-12")
+		(rev "0")
+		(company "Red Zephyr")
+	)
+	(lib_symbols)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+	(embedded_files
+		(file
+			(name "DefaultTemplate.kicad_wks")
+			(type worksheet)
+			(data |KLUv/WDlBzUSAKaZUiEQ0zb8P046nAIYzVA4pXd1hx4JQmcQ4Lq3YLcjAgD43xtIAEMASwCj5S9X
+				tCy9pmc+xJ6bsWjZi/oN4fI/9ytJmkjO33Jek1IWauvH4bWIJOVbv7dvvphKmqyMUorVWT1rXO7b
+				qaSp3HgsoQfiTRVYJWV9oW6rl5qkKOX/uf+9nZitPu1kgT4bzLj6e5e8Pj3Md9+8NfiiT5/+2/uS
+				ovyOXn7w7lH/64/Un8HgPalnjNle+Y6jBuk1AAhGgJALRf25YVLHg5NwlC3SuRFCnXNe1Selcxqu
+				AjbaOi1h2SYSCScK+OG+l9h7g/b9fEEHXfCXHI2tTjVQtT6/75s0k1WzjdFxneGyFavVkA0uQmFm
+				kceim2hbZ55DOSh75KgR9qq04tAgjQdCFBgsOg3SbdtCYi3NLswWGppjY3AKESsmnZQKsf+9GQnl
+				H26gEUXHUM1MilLMbmBEpMbsHBBCdqsvWPFAHnGg6FovJE7mEBCAZtU5BxAMEgItGYiyWTe0i1x2
+				6WViimBKiEDpNZ7CPxz8skGc0CSUQ4hpWMyGgMzrgqcX4Hwp5cDKpN6mBYdJB3hk8a2PjoiAhEGA
+				TgJ+0EGCMCdi6KLNY2DvwwkL2V9JrwLkx3NZemok+Cl/CJrUoSfR/Q3oCBf0ZWLOL+dhiQnE+Eh2
+				JvNofTnl/EWiO8fttUC4JDwWhpZ71GhgiNpNrA1wHCzuFVr5NnO5+BgE77mdhnb7joQLxhsGA39E
+				ves7kvZL/fSuUfgCvkL/r3oEbXy8Kg==|
+			)
+			(checksum "CD90D8E69FE457518DBACD75AAAB3A20")
+		)
+	)
+)
