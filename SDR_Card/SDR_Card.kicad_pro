@@ -670,7 +670,7 @@
         "uuid": "e75cae81-aecf-4ebf-b5f6-9fca8f7c6a75"
       }
     ],
-    "used_designators": "#PWR1-11,J1,R1-4,U1",
+    "used_designators": "#PWR1-38,C1-28,J1,L1-10,R1-4,T1-16,U1",
     "variants": []
   },
   "sheets": [
@@ -681,6 +681,14 @@
     [
       "e75cae81-aecf-4ebf-b5f6-9fca8f7c6a75",
       "Radio"
+    ],
+    [
+      "793f262f-ce27-49dc-8f14-863d81a2c93a",
+      "RF Bank 1"
+    ],
+    [
+      "04907b07-db8e-4b09-a735-ad12a90392de",
+      "RF Bank 2"
     ]
   ],
   "text_variables": {},
