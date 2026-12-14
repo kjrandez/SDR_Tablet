@@ -36,7 +36,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Footprint" "RK3588:BGA1088C65P34X34_2300X2300X204N"
+			(property "Footprint" "CustomFootprints:BGA1088C65P34X34_2300X2300X204N"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -20152,7 +20152,7 @@
 				)
 			)
 		)
-		(property "Footprint" "RK3588:BGA1088C65P34X34_2300X2300X204N"
+		(property "Footprint" "CustomFootprints:BGA1088C65P34X34_2300X2300X204N"
 			(at 245.11 80.01 0)
 			(hide yes)
 			(show_name no)

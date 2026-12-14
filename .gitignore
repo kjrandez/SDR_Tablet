@@ -13,3 +13,5 @@ _autosave-*
 
 
 .history
+
+*.FCBak
